@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.DS_Store
+tests/reports/
+doc/pdoc/
+doc/module_pdfs/
